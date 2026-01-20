@@ -1,0 +1,39 @@
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    background:#eef;
+}
+
+.box{
+    width:300px;
+    padding:20px;
+    text-align:center;
+    background:#fff;
+    border:2px solid #000;
+    border-radius:8px;
+}
+
+input, button{
+    width:100%;
+    padding:8px;
+    margin:6px 0;
+    border:1px solid #000;
+}
+
+button{
+    cursor:pointer;
+    color:#fff;
+    border:0;
+}
+
+.d{
+    background:green;
+}
+
+.w{
+    background:red;
+}
